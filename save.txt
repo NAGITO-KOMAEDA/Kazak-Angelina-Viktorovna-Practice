@@ -1,0 +1,48 @@
+1426 111
+2
+Pickaxe
+36
+80
+pickaxe.png
+Pickaxe
+40
+80
+pickaxe.png
+0
+12
+Cave paintings
+560
+cave_paintings.png
+Corals
+46
+corals.png
+Cephalopod
+70
+cephalopod.png
+Clay pot
+560
+clay_pot.png
+Whale fossil
+70
+whale_fossil.png
+Whale fossil
+263
+whale_fossil.png
+Whale fossil
+30
+whale_fossil.png
+Mammoth bones
+100
+mammoth_bones.png
+Cave paintings
+13
+cave_paintings.png
+Corals
+376
+corals.png
+Brachiopod
+30
+brachiopod.png
+Plant prints
+3
+plant_prints.png
